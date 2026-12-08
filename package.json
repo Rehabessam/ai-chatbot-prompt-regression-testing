@@ -1,0 +1,13 @@
+{
+  "name": "ai-chatbot-prompt-regression-testing",
+  "version": "1.0.0",
+  "private": false,
+  "description": "A self-contained Promptfoo regression testing project for a mock customer-support chatbot.",
+  "scripts": {
+    "eval": "promptfoo eval",
+    "view": "promptfoo view"
+  },
+  "devDependencies": {
+    "promptfoo": "0.121.19"
+  }
+}
